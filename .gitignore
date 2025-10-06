@@ -1,0 +1,15 @@
+*.env
+*.log
+db_volume
+*.DS_Store
+db_data
+*.log
+*.pyc
+.DS_Store
+my_env
+.vscode
+.vscode/*
+.vscode/launch.json
+pagekite.py
+nginx
+blob_config.yaml
